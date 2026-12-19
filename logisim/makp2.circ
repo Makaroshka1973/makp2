@@ -103,17 +103,11 @@
     <comp lib="0" loc="(1030,380)" name="Tunnel">
       <a name="label" val="tty_we"/>
     </comp>
-    <comp lib="0" loc="(1030,390)" name="Tunnel">
-      <a name="label" val="tty_clear"/>
-    </comp>
     <comp lib="0" loc="(1030,400)" name="Tunnel">
       <a name="label" val="kb_clk"/>
     </comp>
     <comp lib="0" loc="(1030,420)" name="Tunnel">
       <a name="label" val="display_we"/>
-    </comp>
-    <comp lib="0" loc="(1030,430)" name="Tunnel">
-      <a name="label" val="display_reset"/>
     </comp>
     <comp lib="0" loc="(1030,440)" name="Tunnel">
       <a name="label" val="mtime_we"/>
@@ -503,9 +497,6 @@
       <a name="facing" val="east"/>
       <a name="label" val="MemWrite"/>
     </comp>
-    <comp lib="0" loc="(1210,570)" name="Tunnel">
-      <a name="label" val="tty_clear"/>
-    </comp>
     <comp lib="0" loc="(1220,3690)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="priv_mode"/>
@@ -554,10 +545,6 @@
     <comp lib="0" loc="(1260,1240)" name="Constant">
       <a name="value" val="0x0"/>
       <a name="width" val="3"/>
-    </comp>
-    <comp lib="0" loc="(1260,270)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="display_reset"/>
     </comp>
     <comp lib="0" loc="(1260,310)" name="Tunnel">
       <a name="facing" val="east"/>
