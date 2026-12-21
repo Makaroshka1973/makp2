@@ -143,7 +143,7 @@
       <a name="width" val="4"/>
     </comp>
     <comp lib="0" loc="(1070,980)" name="Constant">
-      <a name="value" val="0x2"/>
+      <a name="value" val="0x3"/>
       <a name="width" val="4"/>
     </comp>
     <comp lib="0" loc="(1090,2570)" name="Ground">
@@ -3505,7 +3505,7 @@
       <a name="width" val="22"/>
     </comp>
     <comp lib="3" loc="(1320,1200)" name="Shifter">
-      <a name="shift" val="rr"/>
+      <a name="shift" val="rl"/>
       <a name="width" val="32"/>
     </comp>
     <comp lib="3" loc="(170,680)" name="Subtractor">
